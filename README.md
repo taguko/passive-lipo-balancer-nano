@@ -69,9 +69,9 @@ flowchart LR
     end
 
     subgraph Balance["Passive Balancing"]
-        B1["Cell1<br/>33Ω + Photorelays"]
-        B2["Cell2<br/>33Ω + Photorelays"]
-        B3["Cell3<br/>33Ω + Photorelays"]
+        B1["Cell1<br/>33Ω + Photorelay"]
+        B2["Cell2<br/>33Ω + Photorelay"]
+        B3["Cell3<br/>33Ω + Photorelay"]
     end
 
     OLED["OLED Display"]
