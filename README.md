@@ -28,7 +28,7 @@ The goal of this project is to provide a simple and easy-to-understand platform 
 
 - Arduino Nano (ATmega328P)
 - Cell voltage sensing circuits
-- MOSFETs for discharge control
+- Photorelays for discharge control
 - Discharge resistors
 - Battery balance connector
 - Status OLED (optional)
@@ -37,7 +37,7 @@ The goal of this project is to provide a simple and easy-to-understand platform 
 
 The Arduino Nano can be powered from USB at any time. When JP1 is installed, the Cell2+ node (approximately 7.4–8.4 V) is additionally connected to the Nano VIN pin, allowing standalone operation from the battery pack. USB power remains available regardless of the JP1 setting.
 
-Cell voltages are measured through resistor dividers, while individual cells are balanced by switching dedicated MOSFET-resistor discharge paths.
+Cell voltages are measured through resistor dividers, while individual cells are balanced by switching dedicated Photorelays-resistor discharge paths.
 
 ```mermaid
 flowchart LR
@@ -69,9 +69,9 @@ flowchart LR
     end
 
     subgraph Balance["Passive Balancing"]
-        B1["Cell1<br/>33Ω + NMOS"]
-        B2["Cell2<br/>33Ω + NMOS"]
-        B3["Cell3<br/>33Ω + NMOS"]
+        B1["Cell1<br/>33Ω + Photorelays"]
+        B2["Cell2<br/>33Ω + Photorelays"]
+        B3["Cell3<br/>33Ω + Photorelays"]
     end
 
     OLED["OLED Display"]
@@ -105,7 +105,7 @@ flowchart TD
 
     START([Loop Start])
 
-    OFF["Turn All Discharge MOSFETs OFF"]
+    OFF["Turn All Discharge Photorelays OFF"]
 
     MEASURE["Measure A0, A1, A2"]
 

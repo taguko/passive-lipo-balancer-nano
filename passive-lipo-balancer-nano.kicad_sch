@@ -1682,6 +1682,559 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Relay_SolidState:TLP222A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TLP222A"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+				(at -5.08 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=17036&prodName=TLP222A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "MOSFET Photorelay 1-Form-A, Voff 60V, Ion 0,5A, DIP4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFET Output Photorelay 1-Form-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP*W7.62mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLP222A_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -3.175 2.54) (xy -3.175 -2.54) (xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -0.635) (xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -0.635) (xy -3.81 0.635) (xy -2.54 0.635) (xy -3.175 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0.508) (xy -0.635 0.508) (xy -1.016 0.381) (xy -1.016 0.635) (xy -0.635 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -0.508) (xy -0.635 -0.508) (xy -1.016 -0.635) (xy -1.016 -0.381) (xy -0.635 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 2.159) (xy 1.016 0.635)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -0.635) (xy 1.016 -2.159)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 2.286) (xy 1.524 2.032) (xy 1.524 2.032)
+					)
+					(stroke
+						(width 0.3556)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 1.524) (xy 1.524 1.27) (xy 1.524 1.27)
+					)
+					(stroke
+						(width 0.3556)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0.762) (xy 1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3556)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -0.508) (xy 1.524 -0.762)
+					)
+					(stroke
+						(width 0.3556)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -1.27) (xy 1.524 -1.524) (xy 1.524 -1.524)
+					)
+					(stroke
+						(width 0.3556)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -2.032) (xy 1.524 -2.286) (xy 1.524 -2.286)
+					)
+					(stroke
+						(width 0.3556)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 2.159) (xy 2.794 2.159) (xy 2.794 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 1.397) (xy 2.794 1.397) (xy 2.794 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 -0.635) (xy 2.794 -0.635) (xy 2.794 0.635) (xy 1.651 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 -1.397) (xy 2.794 -1.397) (xy 2.794 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.651 -2.159) (xy 2.794 -2.159) (xy 2.794 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.397) (xy 2.286 1.524) (xy 2.286 1.27) (xy 1.778 1.397)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 -1.397) (xy 2.286 -1.27) (xy 2.286 -1.524) (xy 1.778 -1.397)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.794 0.635)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.794 0)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.794 -0.635)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.429 1.651) (xy 4.191 1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.429 -1.651) (xy 4.191 -1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 2.54)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.651) (xy 3.429 0.889) (xy 4.191 0.889) (xy 3.81 1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 0)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -1.651) (xy 3.429 -0.889) (xy 4.191 -0.889) (xy 3.81 -1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.81 -2.54)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TLP222A_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_DIP_x01"
 			(pin_names
 				(offset 0)
@@ -1846,307 +2399,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Transistor_FET:Q_NMOS_GSD"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Q_NMOS_GSD"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "N-MOSFET transistor, gate/source/drain"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Q_NMOS_GSD_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Q_NMOS_GSD_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2549,7 +2801,7 @@
 	)
 	(text "電圧表示"
 		(exclude_from_sim no)
-		(at 43.18 147.32 0)
+		(at 34.29 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2599,7 +2851,7 @@
 	)
 	(text_box "ストレージモード：すべてのセルを3.8Vまで放電\nバランスモード：一番電圧の低いセルと同じ電圧まで放電"
 		(exclude_from_sim no)
-		(at 132.08 190.8571 0)
+		(at 232.41 157.5432 0)
 		(size 43.18 5.9929)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2619,7 +2871,7 @@
 	)
 	(text_box "I\n= 4.2V / 33Ω\n≒ 0.127A\n\nP\n= 0.127A * 0.127A * 33Ω\n≒ 0.532W"
 		(exclude_from_sim no)
-		(at 166.37 103.1639 0)
+		(at 176.53 111.76 0)
 		(size 27.94 16.2161)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2636,6 +2888,26 @@
 			(justify left top)
 		)
 		(uuid "1b637827-f70d-4dcd-98a8-330bb63b2d15")
+	)
+	(text_box "フォトリレーの電流制限抵抗\n(5V - V_{F}) / I_{F}\n= (5V - 1.27V) / 7.5mA\n≈ 497Ω"
+		(exclude_from_sim no)
+		(at 176.53 98.7661 0)
+		(size 29.21 10.16)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2f547598-7da5-4f47-a517-60580eb2bdc9")
 	)
 	(text_box "PORTD：D0~7\nPORTB：D8~13\nPORTC：A0~5"
 		(exclude_from_sim no)
@@ -2659,7 +2931,7 @@
 	)
 	(text_box "100kΩと8.2kΩの合成抵抗は\n(100k * 8.2k) / (100k + 8.2k)\n= 7.57855822551 ≒ 7.58kΩ\nインピーダンスは許容範囲(10kΩ)内\n\n分圧比は\nR2 / (R1 + R2)\n= 8.2 / 108.2\n= 0.0757855822551 ≒ 0.0758\n\nGND基準で考えると\nCell3 = 12.6V * 0.0758 ≒ 0.955V\nCell2 = 8.4V * 0.0758 ≒ 0.637V\nCell1 = 4.2V * 0.0758 ≒ 0.318V"
 		(exclude_from_sim no)
-		(at 133.35 65.9915 0)
+		(at 132.08 59.6415 0)
 		(size 36.83 30.5285)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2697,10 +2969,10 @@
 		)
 		(uuid "a531edfa-0ef8-4184-a4ed-82beaf5ff4ad")
 	)
-	(text_box "一番単純なプログラム\n\nはじめ\n↓\n放電FETすべてOFF\n↓\n電圧測定\n↓\nDIPスイッチからモード判別＆目標電圧決定\n↓\n放電が必要なら放電開始　所定の放電FETをON　オンボードLED点灯\n放電が不要なオンボードLED消灯\n↓\n数秒待つ\n↓\n「はじめ」に戻る"
+	(text_box "一番単純なプログラム\n\nはじめ\n↓\n放電リレーすべてOFF\n↓\n電圧測定\n↓\nDIPスイッチからモード判別＆目標電圧決定\n↓\n放電が必要なら放電開始　所定の放電リレーをON　オンボードLED点灯\n放電が不要なオンボードLED消灯\n↓\n数秒待つ\n↓\n「はじめ」に戻る"
 		(exclude_from_sim no)
-		(at 83.82 155.3869 0)
-		(size 53.34 34.6177)
+		(at 176.53 130.1884 0)
+		(size 54.61 34.6177)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2717,25 +2989,11 @@
 		)
 		(uuid "dcd00241-b0a9-4141-833f-6d1ff691ae95")
 	)
-	(text_box "FETのQ_{G}は9nC\n放電電流は0.17A\nスイッチング時間はだいたい\n9nC / 0.17A\n= 1.80μs"
-		(exclude_from_sim no)
-		(at 118.11 111.0632 0)
-		(size 27.94 12.1268)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "f0d70980-7299-48c1-abeb-be4e983f5462")
+	(junction
+		(at 151.13 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05aab48c-7413-4812-8267-8409dbbd3ddb")
 	)
 	(junction
 		(at 269.24 87.63)
@@ -2748,18 +3006,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13fd3cef-2e7c-49fc-89ae-2c0a96056099")
-	)
-	(junction
-		(at 140.97 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14b14865-ca2f-49e8-8bc7-fd0235542637")
-	)
-	(junction
-		(at 254 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2cfa27a8-40c5-47eb-b49a-4b74742b64cd")
 	)
 	(junction
 		(at 171.45 39.37)
@@ -2780,22 +3026,10 @@
 		(uuid "9bce8784-edde-4318-acf7-557d7610f239")
 	)
 	(junction
-		(at 265.43 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f77036e-2e6f-4c1a-a61a-082279d09695")
-	)
-	(junction
 		(at 77.47 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a18810cb-98c6-4994-bd98-cc0fab0930c2")
-	)
-	(junction
-		(at 209.55 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1bd8c52-5236-4340-901c-e2c44c11ad1a")
 	)
 	(junction
 		(at 269.24 46.99)
@@ -2804,22 +3038,16 @@
 		(uuid "c5dd2a34-cb96-40c2-abdf-0c7210c2304e")
 	)
 	(junction
+		(at 151.13 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ddda223b-255a-4f4b-ba8f-a5680d9341e9")
+	)
+	(junction
 		(at 73.66 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "deefc96b-79d3-446a-9901-a736815552f2")
-	)
-	(junction
-		(at 152.4 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb1e75ba-fc8c-469d-b9ed-8702ecb3f81a")
-	)
-	(junction
-		(at 198.12 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f7fb33b9-f461-4e8f-840b-dad63ecd42e5")
 	)
 	(junction
 		(at 77.47 80.01)
@@ -2897,7 +3125,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 170.18) (xy 33.02 170.18)
+			(xy 21.59 177.8) (xy 24.13 177.8)
 		)
 		(stroke
 			(width 0)
@@ -2947,16 +3175,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 135.89) (xy 198.12 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e131112-7dc7-4c70-9db3-efbe0e5a6a34")
-	)
-	(wire
-		(pts
 			(xy 76.2 80.01) (xy 76.2 78.74)
 		)
 		(stroke
@@ -2977,6 +3195,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 139.7) (xy 151.13 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "120ca228-19b0-428e-8838-77e7a173f1b1")
+	)
+	(wire
+		(pts
 			(xy 24.13 58.42) (xy 24.13 59.69)
 		)
 		(stroke
@@ -2984,16 +3212,6 @@
 			(type default)
 		)
 		(uuid "1494f9fe-e31d-4858-adfd-2a02286cae77")
-	)
-	(wire
-		(pts
-			(xy 240.03 135.89) (xy 242.57 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14e46dc9-b21c-4d58-a039-8e7f683db4fe")
 	)
 	(wire
 		(pts
@@ -3007,6 +3225,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 116.84) (xy 151.13 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd34447-6102-4e5f-a7e3-d335857f16de")
+	)
+	(wire
+		(pts
 			(xy 248.92 67.31) (xy 269.24 67.31)
 		)
 		(stroke
@@ -3014,6 +3242,16 @@
 			(type default)
 		)
 		(uuid "2356729f-581f-4ba5-a457-84af671e0ed0")
+	)
+	(wire
+		(pts
+			(xy 151.13 132.08) (xy 151.13 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26849b9f-5685-4b11-bacc-a77369c4ca87")
 	)
 	(wire
 		(pts
@@ -3027,6 +3265,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 139.7) (xy 151.13 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e47dc24-8581-4c7c-99ac-d4d95ff491a0")
+	)
+	(wire
+		(pts
 			(xy 260.35 97.79) (xy 269.24 97.79)
 		)
 		(stroke
@@ -3037,13 +3285,13 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 156.21) (xy 265.43 152.4)
+			(xy 130.81 111.76) (xy 133.35 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "322a60ec-3b1a-4492-aa41-021ee0456ae1")
+		(uuid "2ec73b1d-1930-4083-8ab5-d931fa0f8425")
 	)
 	(wire
 		(pts
@@ -3064,6 +3312,16 @@
 			(type default)
 		)
 		(uuid "36225982-2669-4dcd-a642-30a6ef08a7a2")
+	)
+	(wire
+		(pts
+			(xy 130.81 163.83) (xy 133.35 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "367dd7cb-9768-4a4b-95e1-bd6c9505ce9b")
 	)
 	(wire
 		(pts
@@ -3107,17 +3365,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 135.89) (xy 257.81 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f24102c-9f8d-4315-92fa-11e541dfc619")
-	)
-	(wire
-		(pts
-			(xy 152.4 128.27) (xy 152.4 130.81)
+			(xy 151.13 156.21) (xy 151.13 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3134,16 +3382,6 @@
 			(type default)
 		)
 		(uuid "418c6702-1964-4470-9cfd-ec763fa25f8c")
-	)
-	(wire
-		(pts
-			(xy 265.43 128.27) (xy 265.43 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43723955-c127-4144-b5ac-ca8ba79cc5d2")
 	)
 	(wire
 		(pts
@@ -3167,16 +3405,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 152.4) (xy 198.12 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59b1be69-7ced-4046-8a34-a4ade1410d10")
-	)
-	(wire
-		(pts
 			(xy 269.24 87.63) (xy 269.24 86.36)
 		)
 		(stroke
@@ -3184,26 +3412,6 @@
 			(type default)
 		)
 		(uuid "5a3062e2-182a-4352-a053-a4563841942e")
-	)
-	(wire
-		(pts
-			(xy 198.12 152.4) (xy 198.12 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ab78454-09e6-41bb-b8c6-a26976365822")
-	)
-	(wire
-		(pts
-			(xy 137.16 135.89) (xy 140.97 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ba18720-bf5e-42b0-a402-844678aaa981")
 	)
 	(wire
 		(pts
@@ -3217,16 +3425,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 140.97) (xy 198.12 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e8b5362-d243-4df3-afdf-f5e8b2a317ef")
-	)
-	(wire
-		(pts
 			(xy 77.47 80.01) (xy 76.2 80.01)
 		)
 		(stroke
@@ -3234,6 +3432,16 @@
 			(type default)
 		)
 		(uuid "60873ed5-70fd-4ece-ae7e-b06e7dc55128")
+	)
+	(wire
+		(pts
+			(xy 133.35 139.7) (xy 133.35 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61969732-0d31-483b-99fd-466997c276b3")
 	)
 	(wire
 		(pts
@@ -3254,6 +3462,26 @@
 			(type default)
 		)
 		(uuid "64cf3b81-aeca-44b7-8d59-56766ac53c42")
+	)
+	(wire
+		(pts
+			(xy 153.67 116.84) (xy 151.13 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66053b01-f8f3-4233-9b7a-b2808ebbda23")
+	)
+	(wire
+		(pts
+			(xy 130.81 134.62) (xy 133.35 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "685dfbc6-5c0f-43d7-babe-438958e2212f")
 	)
 	(wire
 		(pts
@@ -3287,6 +3515,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 99.06) (xy 151.13 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c94d76b-b726-4bd5-94af-3f0fc77fcf1d")
+	)
+	(wire
+		(pts
 			(xy 60.96 43.18) (xy 63.5 43.18)
 		)
 		(stroke
@@ -3294,16 +3532,6 @@
 			(type default)
 		)
 		(uuid "70c8c2c2-ede9-4437-a3c4-3017c104df05")
-	)
-	(wire
-		(pts
-			(xy 184.15 135.89) (xy 186.69 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70fb9edb-b966-4db1-91bb-8a1ac86b1c17")
 	)
 	(wire
 		(pts
@@ -3327,16 +3555,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 119.38) (xy 209.55 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75a898f3-0780-47d3-b320-71d585a1d6f2")
-	)
-	(wire
-		(pts
 			(xy 248.92 69.85) (xy 265.43 69.85)
 		)
 		(stroke
@@ -3344,16 +3562,6 @@
 			(type default)
 		)
 		(uuid "78603485-e08a-473a-8d64-ac0e0b76e23b")
-	)
-	(wire
-		(pts
-			(xy 140.97 135.89) (xy 144.78 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78a4582f-73e2-4c31-8948-ab12436714e7")
 	)
 	(wire
 		(pts
@@ -3377,13 +3585,13 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 152.4) (xy 254 152.4)
+			(xy 151.13 158.75) (xy 148.59 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7ae42512-3998-4524-9216-5be1bd4772e2")
+		(uuid "7ca4c9c8-92b5-4d95-8e64-2f9067e233e8")
 	)
 	(wire
 		(pts
@@ -3407,16 +3615,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 140.97) (xy 152.4 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "837a6630-2e62-4c0e-91d8-d76748cddccf")
-	)
-	(wire
-		(pts
 			(xy 269.24 88.9) (xy 269.24 87.63)
 		)
 		(stroke
@@ -3434,16 +3632,6 @@
 			(type default)
 		)
 		(uuid "850f2cf0-ccc1-45ca-b30c-19809ae648d3")
-	)
-	(wire
-		(pts
-			(xy 254 140.97) (xy 254 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85693172-7e81-4ea9-bbf8-ab05d796e009")
 	)
 	(wire
 		(pts
@@ -3517,26 +3705,6 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 119.38) (xy 265.43 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e45f0ee-27f0-4041-93c1-f90e5c8abe9b")
-	)
-	(wire
-		(pts
-			(xy 140.97 140.97) (xy 140.97 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f0a1403-e07d-4a21-9cf4-5753b38294c8")
-	)
-	(wire
-		(pts
 			(xy 149.86 40.64) (xy 149.86 39.37)
 		)
 		(stroke
@@ -3554,6 +3722,16 @@
 			(type default)
 		)
 		(uuid "91b61551-e4e3-4f6b-b7d9-30cc5534fd44")
+	)
+	(wire
+		(pts
+			(xy 151.13 163.83) (xy 151.13 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "925358f0-ce80-4e44-ba7f-dbf8fa760d5b")
 	)
 	(wire
 		(pts
@@ -3597,23 +3775,13 @@
 	)
 	(wire
 		(pts
-			(xy 254 152.4) (xy 254 148.59)
+			(xy 153.67 99.06) (xy 151.13 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "995e51e9-ef34-47a8-bd96-bedf8048a592")
-	)
-	(wire
-		(pts
-			(xy 152.4 119.38) (xy 152.4 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bf6ae92-8b1c-466c-8a91-6ba72f4316fd")
+		(uuid "9ac76623-264f-4980-bf0a-b27b63503834")
 	)
 	(wire
 		(pts
@@ -3717,6 +3885,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 158.75) (xy 133.35 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1870b84-68bb-4d02-93e8-45a0dcd969ae")
+	)
+	(wire
+		(pts
 			(xy 262.89 46.99) (xy 269.24 46.99)
 		)
 		(stroke
@@ -3737,33 +3915,23 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 156.21) (xy 209.55 152.4)
+			(xy 120.65 111.76) (xy 123.19 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bc86c092-c3ea-4f7b-a954-76dc3f018f18")
+		(uuid "b541f395-6a4b-4330-9f8c-bc40d5a488a7")
 	)
 	(wire
 		(pts
-			(xy 140.97 152.4) (xy 140.97 148.59)
+			(xy 151.13 134.62) (xy 148.59 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bd5d280d-31bb-4e33-b3d1-3f2cd29cd4b7")
-	)
-	(wire
-		(pts
-			(xy 209.55 140.97) (xy 209.55 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be1cfac5-4680-48b1-b2b7-a7b39c17950f")
+		(uuid "bde08118-db30-489d-81c9-6567746b3bb7")
 	)
 	(wire
 		(pts
@@ -3857,13 +4025,33 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 135.89) (xy 254 135.89)
+			(xy 151.13 109.22) (xy 151.13 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7dca646-a5e3-4b33-818c-b6f77ad10791")
+		(uuid "d38af73a-11cf-484d-8407-4a185a1f4dd3")
+	)
+	(wire
+		(pts
+			(xy 151.13 163.83) (xy 148.59 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d686f093-1a1f-489f-b970-968762ec83ba")
+	)
+	(wire
+		(pts
+			(xy 151.13 111.76) (xy 148.59 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7c303bd-10b5-4928-bf78-44d956acd972")
 	)
 	(wire
 		(pts
@@ -3877,7 +4065,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 180.34) (xy 43.18 177.8)
+			(xy 34.29 187.96) (xy 34.29 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3894,36 +4082,6 @@
 			(type default)
 		)
 		(uuid "e06bc453-fd4f-46aa-8f9c-fbbd99fae179")
-	)
-	(wire
-		(pts
-			(xy 152.4 156.21) (xy 152.4 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e20eca37-4138-47de-af64-094a5863cfcc")
-	)
-	(wire
-		(pts
-			(xy 198.12 135.89) (xy 201.93 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e87f6ac6-cc01-45c2-9d5a-ae7350754a32")
-	)
-	(wire
-		(pts
-			(xy 265.43 140.97) (xy 265.43 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8d3bef9-4483-4463-844f-b4ccd7c3a142")
 	)
 	(wire
 		(pts
@@ -3947,13 +4105,43 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 165.1) (xy 33.02 165.1)
+			(xy 148.59 116.84) (xy 151.13 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1ac7df-5570-476e-a8c9-d42217e9ee1c")
+	)
+	(wire
+		(pts
+			(xy 133.35 116.84) (xy 133.35 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeecac9b-8021-4492-980b-34d464730016")
+	)
+	(wire
+		(pts
+			(xy 21.59 172.72) (xy 24.13 172.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f29bf9f0-b1b0-48ea-96de-7c1d49e406d2")
+	)
+	(wire
+		(pts
+			(xy 130.81 163.83) (xy 130.81 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d3c947-e56e-48f6-b905-557cab38e547")
 	)
 	(wire
 		(pts
@@ -3967,13 +4155,23 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 128.27) (xy 209.55 130.81)
+			(xy 120.65 134.62) (xy 123.19 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f69295ed-b28c-47d3-bc70-f4440ecd1c07")
+		(uuid "f4aa94d8-c3e4-49ec-9174-475e96e6dfb9")
+	)
+	(wire
+		(pts
+			(xy 151.13 139.7) (xy 148.59 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f69baf18-d270-4877-9485-a23d8d4d7753")
 	)
 	(wire
 		(pts
@@ -3987,23 +4185,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 135.89) (xy 129.54 135.89)
+			(xy 120.65 158.75) (xy 123.19 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fbfaaf9d-cb0f-4b86-8b77-b771a5395e3d")
-	)
-	(wire
-		(pts
-			(xy 152.4 152.4) (xy 140.97 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd7e5d05-68d3-4e51-be34-a9ee788d5d33")
 	)
 	(wire
 		(pts
@@ -4017,7 +4205,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 156.21) (xy 43.18 157.48)
+			(xy 34.29 163.83) (xy 34.29 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4097,6 +4285,30 @@
 			)
 		)
 	)
+	(global_label "Sink_Cell2"
+		(shape input)
+		(at 120.65 134.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e32108e-8c13-45a6-beb1-1c1dc0d11dc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.8073 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Cell1+"
 		(shape output)
 		(at 201.93 31.75 180)
@@ -4147,7 +4359,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 30.48 165.1 180)
+		(at 21.59 172.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4157,7 +4369,7 @@
 		)
 		(uuid "4156e8d9-4134-40bc-ae2b-b3053965fc56")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.9872 165.1 0)
+			(at 15.0972 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4243,7 +4455,7 @@
 	)
 	(global_label "Sink_Cell1"
 		(shape input)
-		(at 127 135.89 180)
+		(at 120.65 158.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4253,7 +4465,7 @@
 		)
 		(uuid "53004e66-9896-415d-bd47-95aa68fe65d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.1573 135.89 0)
+			(at 107.8073 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4314,6 +4526,30 @@
 		)
 	)
 	(global_label "Cell3+"
+		(shape input)
+		(at 153.67 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86e10987-3eec-423b-b9ba-945c16b15c5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.1261 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Cell3+"
 		(shape output)
 		(at 201.93 67.31 180)
 		(fields_autoplaced yes)
@@ -4339,7 +4575,7 @@
 	)
 	(global_label "Sink_Cell3"
 		(shape input)
-		(at 240.03 135.89 180)
+		(at 120.65 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4347,9 +4583,9 @@
 			)
 			(justify right)
 		)
-		(uuid "8eb9ae5a-c990-4114-85f9-04992b8a4663")
+		(uuid "8fe159c7-155f-4743-842a-29ef116a7032")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.1873 135.89 0)
+			(at 107.8073 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4433,30 +4669,6 @@
 			)
 		)
 	)
-	(global_label "Cell2+"
-		(shape input)
-		(at 209.55 119.38 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a5474bc5-21b7-4eec-bd77-07ca62e7e5a6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 209.55 109.9239 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "V_Cell2"
 		(shape input)
 		(at 91.44 55.88 0)
@@ -4518,30 +4730,6 @@
 		(uuid "bb58033d-d157-44a0-9bdf-4478230aa58c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 192.4739 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "Sink_Cell2"
-		(shape input)
-		(at 184.15 135.89 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c53a7e2d-35ff-4d62-8c14-98566ef1c88f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.3073 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4625,9 +4813,9 @@
 			)
 		)
 	)
-	(global_label "Cell3+"
+	(global_label "Cell2+"
 		(shape input)
-		(at 265.43 119.38 90)
+		(at 153.67 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4635,9 +4823,9 @@
 			)
 			(justify left)
 		)
-		(uuid "d5f4eed8-586c-4c71-af85-231be5be440f")
+		(uuid "d6af6884-3635-4b31-8d28-939873d7698c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 109.9239 90)
+			(at 163.1261 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4651,7 +4839,7 @@
 	)
 	(global_label "Cell1+"
 		(shape input)
-		(at 152.4 119.38 90)
+		(at 153.67 139.7 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4661,7 +4849,7 @@
 		)
 		(uuid "dd79c233-cce4-4325-92d0-8b021e99aaf7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4 109.9239 90)
+			(at 163.1261 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4723,7 +4911,7 @@
 	)
 	(global_label "SDA"
 		(shape bidirectional)
-		(at 30.48 170.18 180)
+		(at 21.59 177.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4733,7 +4921,7 @@
 		)
 		(uuid "f2575bf2-26af-48ad-b83f-a34de0c92662")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.8154 170.18 0)
+			(at 13.9254 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4890,8 +5078,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 190.5 135.89 270)
+		(lib_id "power:GND")
+		(at 133.35 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4900,9 +5088,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "092aaa0a-1aec-4142-8b18-1bb8d6f486f4")
-		(property "Reference" "R11"
-			(at 190.5 129.54 90)
+		(uuid "045406d8-6c74-4aed-990d-58a90beea934")
+		(property "Reference" "#PWR09"
+			(at 133.35 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4911,8 +5100,8 @@
 				)
 			)
 		)
-		(property "Value" "1kΩ"
-			(at 190.5 132.08 90)
+		(property "Value" "GND"
+			(at 133.35 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4921,8 +5110,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 190.5 134.112 90)
+		(property "Footprint" ""
+			(at 133.35 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,7 +5122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 135.89 0)
+			(at 133.35 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4943,90 +5132,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 190.5 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05ddb875-9606-49d7-b873-c4afdb068bd2")
-		)
-		(pin "2"
-			(uuid "3facc9a1-137a-4b26-a77d-e951c77bcc19")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 140.97 144.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0a93e33c-4213-48a6-b8a7-208d13826a5b")
-		(property "Reference" "R13"
-			(at 143.51 143.5099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100kΩ"
-			(at 143.51 146.0499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 142.748 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 140.97 144.78 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5037,185 +5144,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4647f96a-7fa4-422b-9e11-f5cd814a0ea6")
-		)
-		(pin "2"
-			(uuid "604629fa-8e5c-4c3c-9eaf-67ee57f67a06")
+			(uuid "192f6ac5-213e-4043-97b3-6db0f516f3d6")
 		)
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GSD")
-		(at 149.86 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ea82f3a-02a0-447f-a0ab-b2c27ebfe471")
-		(property "Reference" "Q1"
-			(at 156.21 134.6199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MTN2306AN3"
-			(at 156.21 137.1599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
-			(at 154.94 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, gate/source/drain"
-			(at 149.86 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ff5b29f7-1266-4a1f-84e6-f3cb17954c7a")
-		)
-		(pin "1"
-			(uuid "454fd13d-3fe9-4e76-a896-13ff56abdff0")
-		)
-		(pin "3"
-			(uuid "be8fbc1f-cc6f-43a1-8452-02510706f74a")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GSD")
-		(at 207.01 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1633f897-78ae-47b4-8dd5-6cad7fccfa4c")
-		(property "Reference" "Q2"
-			(at 213.36 134.6199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MTN2306AN3"
-			(at 213.36 137.1599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
-			(at 212.09 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 207.01 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, gate/source/drain"
-			(at 207.01 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3ae9945f-75c3-4731-b0e3-17428227ff28")
-		)
-		(pin "1"
-			(uuid "b4a3f0d8-a8e7-42d4-87fb-6b1d720db3a0")
-		)
-		(pin "3"
-			(uuid "9514b398-4ad5-452a-8b26-427919801565")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "Q2")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5311,7 +5245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "244474c2-be7c-4930-b000-97aa458905b9")
-		(property "Reference" "C5"
+		(property "Reference" "C2"
 			(at 273.05 50.7999 0)
 			(hide yes)
 			(show_name no)
@@ -5376,7 +5310,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C5")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -5549,88 +5483,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 254 144.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "29a009dd-9174-4ac6-b636-6185496bd7c7")
-		(property "Reference" "R15"
-			(at 256.54 143.5099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100kΩ"
-			(at 256.54 146.0499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 255.778 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 254 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1e796cc-9421-4072-9f16-77e038fb45d9")
-		)
-		(pin "2"
-			(uuid "1e97e01d-f5d3-4cb0-adb7-6d8de4f36b55")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 46.99 120.65 0)
 		(unit 1)
@@ -5642,7 +5494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e72efe9-20e0-4f3f-8dce-c01feefc75fe")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 46.99 127 0)
 			(hide yes)
 			(show_name no)
@@ -5702,7 +5554,96 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR011")
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay_SolidState:TLP222A")
+		(at 140.97 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fcd4f1f-ea9a-4c79-8aea-9639d0dfa5f6")
+		(property "Reference" "U2"
+			(at 140.97 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLP241A"
+			(at 140.97 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_Socket"
+			(at 135.89 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=14240&prodName=TLP241A"
+			(at 140.97 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Measurement instrumentation / Security equipments / Amusement equipments"
+			(at 140.97 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "581b1e11-6095-40b1-b438-ec506c69e275")
+		)
+		(pin "3"
+			(uuid "75856a63-1538-42d4-be35-9917821518b2")
+		)
+		(pin "4"
+			(uuid "79e2d8ff-9491-4cea-8f8a-4608f2a42cff")
+		)
+		(pin "1"
+			(uuid "79b07f68-990b-40c9-a05d-6d00a3cbecb5")
+		)
+		(instances
+			(project "passive-lipo-balancer-nano"
+				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -5719,7 +5660,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39dbcf59-c95a-46cc-905f-3258f3fab441")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 212.09 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5789,7 +5730,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -5974,7 +5915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41841256-14e3-4619-8986-579ed98cc82e")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 241.3 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,7 +5982,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -6130,84 +6071,6 @@
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 209.55 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4486a8b4-a471-4073-8aea-6a79809f9dd7")
-		(property "Reference" "#PWR014"
-			(at 209.55 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 209.55 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 209.55 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8fc91c21-5ffe-4570-b1dc-574552d8ee8b")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -6617,7 +6480,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 209.55 124.46 180)
+		(at 127 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6626,31 +6489,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "618f06f7-f7db-4b25-b63d-8d8aaa1806c8")
-		(property "Reference" "R8"
-			(at 212.09 123.1899 0)
+		(uuid "646805c4-8078-4102-a3a7-a18fcaaf0450")
+		(property "Reference" "R12"
+			(at 127 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "1W33Ω"
-			(at 212.09 125.7299 0)
+		(property "Value" "470Ω"
+			(at 127 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 211.328 124.46 90)
+		(property "Footprint" ""
+			(at 127 160.528 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6661,7 +6522,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 124.46 0)
+			(at 127 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6533,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 209.55 124.46 0)
+			(at 127 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,15 +6544,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a1ffc5c-9334-4040-94e7-c9424a02da52")
+			(uuid "2c77edd2-5ab5-4e1c-afd0-1072e0899ab9")
 		)
 		(pin "2"
-			(uuid "1602b5aa-8bfc-419d-9965-11987c5d7a2e")
+			(uuid "0e9f14c4-5ff4-4627-8945-a1ec3f9c8553")
 		)
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R8")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -6778,6 +6639,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Relay_SolidState:TLP222A")
+		(at 140.97 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "703905fc-147d-48bb-913b-ec29205e67f0")
+		(property "Reference" "U3"
+			(at 140.97 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLP241A"
+			(at 140.97 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_Socket"
+			(at 135.89 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=14240&prodName=TLP241A"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Measurement instrumentation / Security equipments / Amusement equipments"
+			(at 140.97 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0f743c5a-2d5c-4d0f-9908-aab2b14a7278")
+		)
+		(pin "3"
+			(uuid "0e4c16e3-80cb-4c63-932b-6f342e6b353f")
+		)
+		(pin "4"
+			(uuid "20d47cc6-a01b-4549-9b65-b0fd30a028eb")
+		)
+		(pin "1"
+			(uuid "45f28f8e-5a6a-49bf-a16a-763b1b260127")
+		)
+		(instances
+			(project "passive-lipo-balancer-nano"
+				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 81.28 25.4 0)
 		(unit 1)
@@ -6856,8 +6806,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 265.43 156.21 0)
+		(lib_id "Relay_SolidState:TLP222A")
+		(at 140.97 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6866,9 +6816,54 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "71955a8a-5e96-4898-ad7d-fd7f1204b08b")
-		(property "Reference" "#PWR015"
-			(at 265.43 162.56 0)
+		(uuid "72ef19d5-0393-4fe6-bf60-9717fea3ad2d")
+		(property "Reference" "U1"
+			(at 140.97 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLP241A"
+			(at 140.97 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_Socket"
+			(at 135.89 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=14240&prodName=TLP241A"
+			(at 140.97 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Measurement instrumentation / Security equipments / Amusement equipments"
+			(at 140.97 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6878,8 +6873,51 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 265.43 161.29 0)
+		(pin "2"
+			(uuid "9e120710-429f-4ac0-abd2-4c23922485c6")
+		)
+		(pin "3"
+			(uuid "db5d6d2a-ecda-419f-abf4-477106066663")
+		)
+		(pin "4"
+			(uuid "79838644-e645-4b82-a039-e981e5399225")
+		)
+		(pin "1"
+			(uuid "3221b9a5-d633-4fed-8932-21d140dc45db")
+		)
+		(instances
+			(project "passive-lipo-balancer-nano"
+				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73c354b0-98da-424a-99e7-6ff0da8e8961")
+		(property "Reference" "R10"
+			(at 127 128.27 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470Ω"
+			(at 127 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6889,7 +6927,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 156.21 0)
+			(at 127 136.398 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6900,86 +6938,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 265.43 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9837174-a078-475b-9adc-01bb029ee648")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 198.12 144.78 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "71d8e541-ac48-47e6-8f4a-1efbac378514")
-		(property "Reference" "R14"
-			(at 200.66 143.5099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100kΩ"
-			(at 200.66 146.0499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 199.898 144.78 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 144.78 0)
+			(at 127 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6990,7 +6949,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 198.12 144.78 0)
+			(at 127 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7001,95 +6960,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "4cba0d9f-0755-44f5-921a-6df96ce2966d")
+			(uuid "c64fff0c-7084-4cfb-8a3b-726c7fab23f0")
 		)
 		(pin "2"
-			(uuid "8b81be7c-f044-4fdd-a13d-85e155622132")
+			(uuid "a9815076-99bf-471e-9c98-6bf3af580914")
 		)
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 246.38 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "752ff10d-7d0d-4551-b7e8-1bc709c054d5")
-		(property "Reference" "R12"
-			(at 246.38 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1kΩ"
-			(at 246.38 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 246.38 134.112 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 246.38 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b2b4934c-1f4c-48e8-8d37-dfaaebf82055")
-		)
-		(pin "2"
-			(uuid "68bf5243-ebaa-4dc1-b19b-0885fc84dfcf")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R12")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -7097,7 +6976,7 @@
 	)
 	(symbol
 		(lib_id "Display_Graphic:ER_OLEDM0.91_1x-I2C")
-		(at 43.18 167.64 0)
+		(at 34.29 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7107,8 +6986,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "836a978a-887e-464d-bc4a-824bceb054a3")
-		(property "Reference" "U1"
-			(at 52.07 166.3699 0)
+		(property "Reference" "U4"
+			(at 43.18 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7119,7 +6998,7 @@
 			)
 		)
 		(property "Value" "ER_OLEDM0.91_1x-I2C"
-			(at 52.07 168.9099 0)
+			(at 43.18 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7130,7 +7009,7 @@
 			)
 		)
 		(property "Footprint" "Display:ER_OLEDM0.91_1x-I2C"
-			(at 61.214 180.34 0)
+			(at 52.324 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7141,7 +7020,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-OLEDM0.91-1_Datasheet.pdf"
-			(at 85.852 182.372 0)
+			(at 76.962 189.992 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7152,7 +7031,7 @@
 			)
 		)
 		(property "Description" "SSD1306 OLED module, 0.91 inch, 128x32, I2C"
-			(at 69.85 184.404 0)
+			(at 60.96 192.024 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7177,7 +7056,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -7195,7 +7074,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84e3eae5-e4ae-4148-8878-02389c3e52bc")
-		(property "Reference" "C4"
+		(property "Reference" "C1"
 			(at 273.05 40.6399 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +7139,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -7268,7 +7147,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 43.18 156.21 0)
+		(at 34.29 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7278,8 +7157,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "895bbf1b-9bdb-4337-9791-97c40b427aff")
-		(property "Reference" "#PWR012"
-			(at 43.18 160.02 0)
+		(property "Reference" "#PWR014"
+			(at 34.29 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7290,7 +7169,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 43.18 151.13 0)
+			(at 34.29 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7300,7 +7179,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 156.21 0)
+			(at 34.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7311,7 +7190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 156.21 0)
+			(at 34.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7322,7 +7201,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 43.18 156.21 0)
+			(at 34.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7338,7 +7217,85 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR012")
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 130.81 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8db0952d-67b6-4b6b-9ad0-992723028194")
+		(property "Reference" "#PWR015"
+			(at 130.81 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07da285a-8081-49cc-814f-88c46200f43e")
+		)
+		(instances
+			(project "passive-lipo-balancer-nano"
+				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7417,6 +7374,86 @@
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e5f5316-876a-4a1f-95b2-b2e4f2020f98")
+		(property "Reference" "R8"
+			(at 127 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470Ω"
+			(at 127 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 127 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee78adc1-9f3d-47ff-80d4-2363ccf225eb")
+		)
+		(pin "2"
+			(uuid "050ce625-1d32-44b9-b9b3-c6eed0fa2b2f")
+		)
+		(instances
+			(project "passive-lipo-balancer-nano"
+				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -7512,7 +7549,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a84b49a3-0911-4e71-858d-2c23fbd96703")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 34.29 127 0)
 			(hide yes)
 			(show_name no)
@@ -7572,7 +7609,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -7912,7 +7949,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba92ccdf-b9db-4ee3-8a07-372f7c4accf2")
-		(property "Reference" "C6"
+		(property "Reference" "C3"
 			(at 273.05 71.1199 0)
 			(hide yes)
 			(show_name no)
@@ -7977,7 +8014,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C6")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -7995,7 +8032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcca60f0-f51f-4143-8027-cee7a2fa4983")
-		(property "Reference" "C7"
+		(property "Reference" "C4"
 			(at 273.05 81.2799 0)
 			(hide yes)
 			(show_name no)
@@ -8060,7 +8097,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C7")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8068,7 +8105,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 180.34 0)
+		(at 34.29 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8078,8 +8115,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd71ac14-3bdb-4aec-8488-6b831ea719cc")
-		(property "Reference" "#PWR016"
-			(at 43.18 186.69 0)
+		(property "Reference" "#PWR017"
+			(at 34.29 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8090,7 +8127,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 185.42 0)
+			(at 34.29 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8100,7 +8137,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 180.34 0)
+			(at 34.29 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8111,7 +8148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 180.34 0)
+			(at 34.29 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8122,7 +8159,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 180.34 0)
+			(at 34.29 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8138,7 +8175,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR016")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8234,7 +8271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5c7d7c8-4970-4141-8c32-cbe189b9bba6")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR010"
 			(at 21.59 127 0)
 			(hide yes)
 			(show_name no)
@@ -8294,7 +8331,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR09")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -8312,7 +8349,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9c2fcc1-9cdb-413c-b837-ea9364922968")
-		(property "Reference" "C8"
+		(property "Reference" "C5"
 			(at 273.05 91.4399 0)
 			(hide yes)
 			(show_name no)
@@ -8377,7 +8414,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C8")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -8466,8 +8503,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GSD")
-		(at 262.89 135.89 0)
+		(lib_id "power:GND")
+		(at 133.35 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8476,31 +8513,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d73262cb-6636-4b2b-91da-a30e4be93475")
-		(property "Reference" "Q3"
-			(at 269.24 134.6199 0)
+		(uuid "d4c06cc4-a8e8-484e-9d3e-31bcecba0933")
+		(property "Reference" "#PWR013"
+			(at 133.35 148.59 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MTN2306AN3"
-			(at 269.24 137.1599 0)
+		(property "Value" "GND"
+			(at 133.35 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
-			(at 267.97 133.35 0)
+		(property "Footprint" ""
+			(at 133.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8511,7 +8547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 135.89 0)
+			(at 133.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8521,8 +8557,8 @@
 				)
 			)
 		)
-		(property "Description" "N-MOSFET transistor, gate/source/drain"
-			(at 262.89 135.89 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8531,20 +8567,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "5bf50739-00a2-484b-8ae4-f97651188ce5")
 		)
 		(pin "1"
-			(uuid "a581c253-f05d-476f-8a0b-542b3144ca97")
-		)
-		(pin "3"
-			(uuid "73f0660d-ffc3-4d5c-b67b-73c5bc3f3cf5")
+			(uuid "1c165cdd-bbff-46c5-b03b-665090a21777")
 		)
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "Q3")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8552,7 +8582,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 152.4 124.46 180)
+		(at 151.13 152.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8562,8 +8592,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db11f221-5ad5-4dae-97c4-c715d34018d5")
-		(property "Reference" "R7"
-			(at 154.94 123.1899 0)
+		(property "Reference" "R11"
+			(at 153.67 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8574,7 +8604,7 @@
 			)
 		)
 		(property "Value" "1W33Ω"
-			(at 154.94 125.7299 0)
+			(at 153.67 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8585,7 +8615,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 154.178 124.46 90)
+			(at 152.908 152.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8596,7 +8626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 124.46 0)
+			(at 151.13 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8607,7 +8637,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 152.4 124.46 0)
+			(at 151.13 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8626,15 +8656,15 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R7")
+					(reference "R11")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 152.4 156.21 0)
+		(lib_id "Device:R")
+		(at 151.13 105.41 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8643,30 +8673,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e0ffdef9-3958-4c7f-8ff7-eecd99d9ea46")
-		(property "Reference" "#PWR013"
-			(at 152.4 162.56 0)
-			(hide yes)
+		(uuid "de8e3482-9698-4c03-8ad3-5776d70cd3f9")
+		(property "Reference" "R7"
+			(at 153.67 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "GND"
-			(at 152.4 161.29 0)
+		(property "Value" "1W33Ω"
+			(at 153.67 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 152.4 156.21 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 152.908 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8677,7 +8708,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 156.21 0)
+			(at 151.13 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f11ed8f-47cb-4459-ba0a-fe1bc678d15a")
+		)
+		(pin "2"
+			(uuid "d6314be4-5aea-40c1-a1cb-67a940d600b9")
+		)
+		(instances
+			(project "passive-lipo-balancer-nano"
+				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 151.13 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0ffdef9-3958-4c7f-8ff7-eecd99d9ea46")
+		(property "Reference" "#PWR016"
+			(at 151.13 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8688,7 +8800,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 156.21 0)
+			(at 151.13 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8704,7 +8816,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR013")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -8790,7 +8902,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 265.43 124.46 180)
+		(at 151.13 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8799,9 +8911,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ed3f121f-c3c4-4b2b-b632-311743651883")
+		(uuid "fa5fa30c-585f-4c6f-ac93-fd2a74e23906")
 		(property "Reference" "R9"
-			(at 267.97 123.1899 0)
+			(at 153.67 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8812,7 +8924,7 @@
 			)
 		)
 		(property "Value" "1W33Ω"
-			(at 267.97 125.7299 0)
+			(at 153.67 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8823,7 +8935,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 267.208 124.46 90)
+			(at 152.908 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8834,7 +8946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 124.46 0)
+			(at 151.13 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8845,7 +8957,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 265.43 124.46 0)
+			(at 151.13 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8856,10 +8968,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "529fdbaf-2061-4fcb-8a42-9d7630259271")
+			(uuid "dfd93cc4-efc5-4771-8362-cc116ad385ea")
 		)
 		(pin "2"
-			(uuid "beb7cdd5-55a3-4c33-a1d7-2dd7fd5b0552")
+			(uuid "42c15198-6640-4723-bb6e-5ca79becc887")
 		)
 		(instances
 			(project "passive-lipo-balancer-nano"
@@ -9025,86 +9137,6 @@
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 133.35 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fe8100b3-ab34-4095-8099-472da69c049d")
-		(property "Reference" "R10"
-			(at 133.35 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1kΩ"
-			(at 133.35 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 133.35 134.112 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba211301-50d6-4ddf-ba4f-57f6c6e3db81")
-		)
-		(pin "2"
-			(uuid "d089e01a-9a18-4364-85e2-e5b297f6a111")
-		)
-		(instances
-			(project "passive-lipo-balancer-nano"
-				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R10")
 					(unit 1)
 				)
 			)
