@@ -5,7 +5,7 @@
 	(uuid "72d8573a-db7d-420b-a0f0-68b69316f634")
 	(paper "A4")
 	(title_block
-		(date "2026-11-01")
+		(date "${CURRENT_DATE}")
 		(rev "${REV}")
 	)
 	(lib_symbols
@@ -2851,7 +2851,7 @@
 	)
 	(text_box "ストレージモード：すべてのセルを3.8Vまで放電\nバランスモード：一番電圧の低いセルと同じ電圧まで放電"
 		(exclude_from_sim no)
-		(at 232.41 157.5432 0)
+		(at 228.6 119.7371 0)
 		(size 43.18 5.9929)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2869,10 +2869,10 @@
 		)
 		(uuid "166abe65-5f6d-4fba-b3c8-5e0469b32ef8")
 	)
-	(text_box "I\n= 4.2V / 33Ω\n≒ 0.127A\n\nP\n= 0.127A * 0.127A * 33Ω\n≒ 0.532W"
+	(text_box "放電用抵抗の発熱\n\nI\n= 4.2V / 33Ω\n≈ 0.127A\n\nP\n= 0.127A * 0.127A * 33Ω\n≈ 0.532W"
 		(exclude_from_sim no)
 		(at 176.53 111.76 0)
-		(size 27.94 16.2161)
+		(size 27.94 20.3053)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2929,7 +2929,7 @@
 		)
 		(uuid "437da7b3-a63e-4fb3-a80d-d751461d222f")
 	)
-	(text_box "100kΩと8.2kΩの合成抵抗は\n(100k * 8.2k) / (100k + 8.2k)\n= 7.57855822551 ≒ 7.58kΩ\nインピーダンスは許容範囲(10kΩ)内\n\n分圧比は\nR2 / (R1 + R2)\n= 8.2 / 108.2\n= 0.0757855822551 ≒ 0.0758\n\nGND基準で考えると\nCell3 = 12.6V * 0.0758 ≒ 0.955V\nCell2 = 8.4V * 0.0758 ≒ 0.637V\nCell1 = 4.2V * 0.0758 ≒ 0.318V"
+	(text_box "100kΩと8.2kΩの合成抵抗は\n(100k * 8.2k) / (100k + 8.2k)\n= 7.57855822551 ≈ 7.58kΩ\nインピーダンスは許容範囲(10kΩ)内\n\n分圧比は\nR2 / (R1 + R2)\n= 8.2 / 108.2\n= 0.0757855822551 ≈ 0.0758\n\nGND基準で考えると\nCell3 = 12.6V * 0.0758 ≈ 0.955V\nCell2 = 8.4V * 0.0758 ≈ 0.637V\nCell1 = 4.2V * 0.0758 ≈ 0.318V"
 		(exclude_from_sim no)
 		(at 132.08 59.6415 0)
 		(size 36.83 30.5285)
@@ -2971,7 +2971,7 @@
 	)
 	(text_box "一番単純なプログラム\n\nはじめ\n↓\n放電リレーすべてOFF\n↓\n電圧測定\n↓\nDIPスイッチからモード判別＆目標電圧決定\n↓\n放電が必要なら放電開始　所定の放電リレーをON　オンボードLED点灯\n放電が不要なオンボードLED消灯\n↓\n数秒待つ\n↓\n「はじめ」に戻る"
 		(exclude_from_sim no)
-		(at 176.53 130.1884 0)
+		(at 228.6 129.2123 0)
 		(size 54.61 34.6177)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -2988,12 +2988,6 @@
 			(justify left top)
 		)
 		(uuid "dcd00241-b0a9-4141-833f-6d1ff691ae95")
-	)
-	(junction
-		(at 151.13 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "05aab48c-7413-4812-8267-8409dbbd3ddb")
 	)
 	(junction
 		(at 269.24 87.63)
@@ -3036,12 +3030,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c5dd2a34-cb96-40c2-abdf-0c7210c2304e")
-	)
-	(junction
-		(at 151.13 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ddda223b-255a-4f4b-ba8f-a5680d9341e9")
 	)
 	(junction
 		(at 73.66 26.67)
@@ -3135,6 +3123,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 111.76) (xy 158.75 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07cd0236-3702-4430-a27a-6258b34a8144")
+	)
+	(wire
+		(pts
 			(xy 269.24 78.74) (xy 269.24 77.47)
 		)
 		(stroke
@@ -3195,7 +3193,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 139.7) (xy 151.13 139.7)
+			(xy 148.59 139.7) (xy 161.29 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3225,16 +3223,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 116.84) (xy 151.13 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bd34447-6102-4e5f-a7e3-d335857f16de")
-	)
-	(wire
-		(pts
 			(xy 248.92 67.31) (xy 269.24 67.31)
 		)
 		(stroke
@@ -3245,16 +3233,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 132.08) (xy 151.13 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26849b9f-5685-4b11-bacc-a77369c4ca87")
-	)
-	(wire
-		(pts
 			(xy 201.93 67.31) (xy 204.47 67.31)
 		)
 		(stroke
@@ -3262,16 +3240,6 @@
 			(type default)
 		)
 		(uuid "2c009a86-93f7-4d5e-88dc-405d7481aa7c")
-	)
-	(wire
-		(pts
-			(xy 151.13 139.7) (xy 151.13 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e47dc24-8581-4c7c-99ac-d4d95ff491a0")
 	)
 	(wire
 		(pts
@@ -3325,6 +3293,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 134.62) (xy 158.75 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3715930f-f164-42d9-a626-ed7d2fed4dd0")
+	)
+	(wire
+		(pts
 			(xy 148.59 39.37) (xy 149.86 39.37)
 		)
 		(stroke
@@ -3362,16 +3340,6 @@
 			(type default)
 		)
 		(uuid "3c663ab4-c236-4954-a998-78439e74cd3c")
-	)
-	(wire
-		(pts
-			(xy 151.13 156.21) (xy 151.13 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f3b6c26-c6c3-44b8-b202-0ecfc483fce1")
 	)
 	(wire
 		(pts
@@ -3465,16 +3433,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 116.84) (xy 151.13 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66053b01-f8f3-4233-9b7a-b2808ebbda23")
-	)
-	(wire
-		(pts
 			(xy 130.81 134.62) (xy 133.35 134.62)
 		)
 		(stroke
@@ -3512,16 +3470,6 @@
 			(type default)
 		)
 		(uuid "696eac07-7c23-407f-9e05-ab24bfa53306")
-	)
-	(wire
-		(pts
-			(xy 151.13 99.06) (xy 151.13 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c94d76b-b726-4bd5-94af-3f0fc77fcf1d")
 	)
 	(wire
 		(pts
@@ -3725,16 +3673,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 163.83) (xy 151.13 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "925358f0-ce80-4e44-ba7f-dbf8fa760d5b")
-	)
-	(wire
-		(pts
 			(xy 269.24 67.31) (xy 269.24 68.58)
 		)
 		(stroke
@@ -3772,16 +3710,6 @@
 			(type default)
 		)
 		(uuid "98ef7835-b651-4eff-acd2-5d396d9c5c9f")
-	)
-	(wire
-		(pts
-			(xy 153.67 99.06) (xy 151.13 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ac76623-264f-4980-bf0a-b27b63503834")
 	)
 	(wire
 		(pts
@@ -4025,17 +3953,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 109.22) (xy 151.13 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d38af73a-11cf-484d-8407-4a185a1f4dd3")
-	)
-	(wire
-		(pts
-			(xy 151.13 163.83) (xy 148.59 163.83)
+			(xy 161.29 163.83) (xy 148.59 163.83)
 		)
 		(stroke
 			(width 0)
@@ -4075,6 +3993,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 158.75) (xy 158.75 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4f0c7e-a431-4d57-afc4-2e588eb60c98")
+	)
+	(wire
+		(pts
 			(xy 81.28 25.4) (xy 81.28 27.94)
 		)
 		(stroke
@@ -4105,7 +4033,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 116.84) (xy 151.13 116.84)
+			(xy 148.59 116.84) (xy 161.29 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4165,16 +4093,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 139.7) (xy 148.59 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f69baf18-d270-4877-9485-a23d8d4d7753")
-	)
-	(wire
-		(pts
 			(xy 265.43 69.85) (xy 265.43 77.47)
 		)
 		(stroke
@@ -4212,6 +4130,30 @@
 			(type default)
 		)
 		(uuid "ffb8fc82-7ac0-4361-a241-0c6d34ede3d7")
+	)
+	(global_label "Cell3+"
+		(shape input)
+		(at 161.29 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f18e644-b1a6-4193-a1cb-b7dcdf74f5c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.7461 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(global_label "V_Cell1"
 		(shape output)
@@ -4346,6 +4288,30 @@
 		(uuid "39a46cf5-991b-407a-9a86-9f5741b4759d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 171.45 18.4839 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Cell1+"
+		(shape input)
+		(at 161.29 158.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f379266-ffbf-4cbb-b056-c7e8d5c3a314")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.7461 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4526,30 +4492,6 @@
 		)
 	)
 	(global_label "Cell3+"
-		(shape input)
-		(at 153.67 99.06 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "86e10987-3eec-423b-b9ba-945c16b15c5f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.1261 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Cell3+"
 		(shape output)
 		(at 201.93 67.31 180)
 		(fields_autoplaced yes)
@@ -4693,6 +4635,30 @@
 			)
 		)
 	)
+	(global_label "Cell2+"
+		(shape input)
+		(at 161.29 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aae69b28-3950-4b7e-ae8c-f366d943cb57")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.7461 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "V_Cell1"
 		(shape input)
 		(at 91.44 53.34 0)
@@ -4815,7 +4781,7 @@
 	)
 	(global_label "Cell2+"
 		(shape input)
-		(at 153.67 116.84 0)
+		(at 161.29 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4825,7 +4791,7 @@
 		)
 		(uuid "d6af6884-3635-4b31-8d28-939873d7698c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.1261 116.84 0)
+			(at 170.7461 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4839,7 +4805,7 @@
 	)
 	(global_label "Cell1+"
 		(shape input)
-		(at 153.67 139.7 0)
+		(at 161.29 139.7 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4849,7 +4815,7 @@
 		)
 		(uuid "dd79c233-cce4-4325-92d0-8b021e99aaf7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 163.1261 139.7 0)
+			(at 170.7461 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,7 +5055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "045406d8-6c74-4aed-990d-58a90beea934")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR011"
 			(at 133.35 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5149,7 +5115,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR09")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -5167,7 +5133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19b5f490-12f6-45d8-854a-d1c13ec68a59")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR017"
 			(at 201.93 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5227,7 +5193,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR07")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -5245,9 +5211,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "244474c2-be7c-4930-b000-97aa458905b9")
-		(property "Reference" "C2"
+		(property "Reference" "C5"
 			(at 273.05 50.7999 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5310,7 +5275,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C2")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5328,7 +5293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29216732-6630-49f7-bdf7-a3eb1d5ffaf6")
-		(property "Reference" "R3"
+		(property "Reference" "R11"
 			(at 173.99 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5392,7 +5357,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R3")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -5494,7 +5459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e72efe9-20e0-4f3f-8dce-c01feefc75fe")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR06"
 			(at 46.99 127 0)
 			(hide yes)
 			(show_name no)
@@ -5554,7 +5519,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR012")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -5572,7 +5537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fcd4f1f-ea9a-4c79-8aea-9639d0dfa5f6")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 140.97 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5643,7 +5608,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -5660,7 +5625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39dbcf59-c95a-46cc-905f-3258f3fab441")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 212.09 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5730,7 +5695,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -5915,7 +5880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41841256-14e3-4619-8986-579ed98cc82e")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 241.3 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5982,7 +5947,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -6088,7 +6053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "478c134b-5d28-4455-ae61-3b00b1c8bc55")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR013"
 			(at 149.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6148,7 +6113,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR04")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6248,7 +6213,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5355737f-2910-4931-b573-ec6c23a33f2f")
-		(property "Reference" "R1"
+		(property "Reference" "R4"
 			(at 130.81 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6277,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R1")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -6330,7 +6295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53d65db8-a3d7-49b2-bcf9-2a66692ae168")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR015"
 			(at 171.45 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6390,7 +6355,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR05")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -6408,7 +6373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5467b0fd-4838-459b-8cbf-a961753638fc")
-		(property "Reference" "R6"
+		(property "Reference" "R12"
 			(at 173.99 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6472,7 +6437,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R6")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -6490,7 +6455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "646805c4-8078-4102-a3a7-a18fcaaf0450")
-		(property "Reference" "R12"
+		(property "Reference" "R3"
 			(at 127 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6510,7 +6475,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 127 160.528 90)
 			(hide yes)
 			(show_name no)
@@ -6552,7 +6517,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R12")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6650,7 +6615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "703905fc-147d-48bb-913b-ec29205e67f0")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 140.97 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6721,7 +6686,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "U3")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -6739,7 +6704,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70f410ca-3f49-45b5-8397-6815bd81fe23")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR08"
 			(at 81.28 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6799,7 +6764,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR01")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6817,7 +6782,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72ef19d5-0393-4fe6-bf60-9717fea3ad2d")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 140.97 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6888,7 +6853,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -6906,7 +6871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73c354b0-98da-424a-99e7-6ff0da8e8961")
-		(property "Reference" "R10"
+		(property "Reference" "R2"
 			(at 127 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6926,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 127 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -6968,7 +6933,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R10")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -6986,7 +6951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "836a978a-887e-464d-bc4a-824bceb054a3")
-		(property "Reference" "U4"
+		(property "Reference" "U1"
 			(at 43.18 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7056,7 +7021,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "U4")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -7074,9 +7039,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84e3eae5-e4ae-4148-8878-02389c3e52bc")
-		(property "Reference" "C1"
+		(property "Reference" "C4"
 			(at 273.05 40.6399 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7139,7 +7103,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C1")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -7157,7 +7121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "895bbf1b-9bdb-4337-9791-97c40b427aff")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR04"
 			(at 34.29 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -7217,7 +7181,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR014")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7235,7 +7199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8db0952d-67b6-4b6b-9ad0-992723028194")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR010"
 			(at 130.81 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7295,7 +7259,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR015")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7313,7 +7277,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9322dbb2-ca2e-40c0-868b-fb3d9978a33d")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR09"
 			(at 128.27 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7373,7 +7337,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR03")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7391,7 +7355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e5f5316-876a-4a1f-95b2-b2e4f2020f98")
-		(property "Reference" "R8"
+		(property "Reference" "R1"
 			(at 127 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7411,7 +7375,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 127 113.538 90)
 			(hide yes)
 			(show_name no)
@@ -7453,7 +7417,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R8")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -7471,7 +7435,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a352a1a8-ff40-455d-919f-374964986b68")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 58.42 80.645 0)
 			(hide yes)
 			(show_name no)
@@ -7531,7 +7495,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7549,7 +7513,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a84b49a3-0911-4e71-858d-2c23fbd96703")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR03"
 			(at 34.29 127 0)
 			(hide yes)
 			(show_name no)
@@ -7609,7 +7573,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR011")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7627,7 +7591,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad01ee62-3a63-4d96-a14a-58f5b0aa2cb2")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR016"
 			(at 201.93 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7687,7 +7651,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR02")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7705,7 +7669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adf02d35-bc30-4a0c-9913-05586944e5bd")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 152.4 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7769,7 +7733,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -7867,7 +7831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b30cfbc3-dc92-4564-a259-d65768698950")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 130.81 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7931,7 +7895,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -7949,9 +7913,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba92ccdf-b9db-4ee3-8a07-372f7c4accf2")
-		(property "Reference" "C3"
+		(property "Reference" "C6"
 			(at 273.05 71.1199 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8014,7 +7977,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C3")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -8032,9 +7995,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcca60f0-f51f-4143-8027-cee7a2fa4983")
-		(property "Reference" "C4"
+		(property "Reference" "C7"
 			(at 273.05 81.2799 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8097,7 +8059,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C4")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -8115,7 +8077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd71ac14-3bdb-4aec-8488-6b831ea719cc")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR05"
 			(at 34.29 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -8175,7 +8137,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR017")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -8193,7 +8155,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4b003b4-efe7-43d3-b2a7-7c24c92f66bb")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 73.66 23.495 0)
 			(hide yes)
 			(show_name no)
@@ -8253,7 +8215,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -8271,7 +8233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5c7d7c8-4970-4141-8c32-cbe189b9bba6")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR01"
 			(at 21.59 127 0)
 			(hide yes)
 			(show_name no)
@@ -8331,7 +8293,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR010")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -8349,9 +8311,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9c2fcc1-9cdb-413c-b837-ea9364922968")
-		(property "Reference" "C5"
+		(property "Reference" "C8"
 			(at 273.05 91.4399 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8414,7 +8375,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "C5")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -8514,7 +8475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4c06cc4-a8e8-484e-9d3e-31bcecba0933")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR012"
 			(at 133.35 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8574,7 +8535,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR013")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -8582,7 +8543,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 151.13 152.4 180)
+		(at 154.94 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8592,30 +8553,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db11f221-5ad5-4dae-97c4-c715d34018d5")
-		(property "Reference" "R11"
-			(at 153.67 151.1299 0)
+		(property "Reference" "R10"
+			(at 154.94 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1W33Ω"
-			(at 153.67 153.6699 0)
+			(at 154.94 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 152.908 152.4 90)
+			(at 154.94 160.528 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8626,7 +8585,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 152.4 0)
+			(at 154.94 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8637,7 +8596,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 151.13 152.4 0)
+			(at 154.94 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8656,7 +8615,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R11")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -8664,7 +8623,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 151.13 105.41 180)
+		(at 154.94 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8674,30 +8633,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de8e3482-9698-4c03-8ad3-5776d70cd3f9")
-		(property "Reference" "R7"
-			(at 153.67 104.1399 0)
+		(property "Reference" "R8"
+			(at 154.94 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1W33Ω"
-			(at 153.67 106.6799 0)
+			(at 154.94 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 152.908 105.41 90)
+			(at 154.94 113.538 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8708,7 +8665,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 105.41 0)
+			(at 154.94 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8719,7 +8676,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 151.13 105.41 0)
+			(at 154.94 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +8695,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R7")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8746,7 +8703,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 166.37 0)
+		(at 161.29 163.83 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8756,8 +8713,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0ffdef9-3958-4c7f-8ff7-eecd99d9ea46")
-		(property "Reference" "#PWR016"
-			(at 151.13 172.72 0)
+		(property "Reference" "#PWR014"
+			(at 167.64 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,17 +8725,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 171.45 0)
+			(at 165.1 163.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 166.37 0)
+			(at 161.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8789,7 +8747,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 166.37 0)
+			(at 161.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8800,7 +8758,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 166.37 0)
+			(at 161.29 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8816,7 +8774,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR016")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8834,7 +8792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e59786cd-5dc8-450e-bd11-f29d59a2a789")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR07"
 			(at 77.47 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8894,7 +8852,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR08")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -8902,7 +8860,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 151.13 128.27 180)
+		(at 154.94 134.62 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8913,29 +8871,27 @@
 		(fields_autoplaced yes)
 		(uuid "fa5fa30c-585f-4c6f-ac93-fd2a74e23906")
 		(property "Reference" "R9"
-			(at 153.67 126.9999 0)
+			(at 154.94 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1W33Ω"
-			(at 153.67 129.5399 0)
+			(at 154.94 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 152.908 128.27 90)
+			(at 154.94 136.398 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,7 +8902,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 128.27 0)
+			(at 154.94 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8957,7 +8913,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 151.13 128.27 0)
+			(at 154.94 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8994,7 +8950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faaf925c-e94b-4338-aee2-d4d772af5624")
-		(property "Reference" "R2"
+		(property "Reference" "R6"
 			(at 152.4 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9058,7 +9014,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "R2")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -9076,7 +9032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcc45516-7023-4906-80e0-19bf27d595e3")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR02"
 			(at 24.13 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9136,7 +9092,7 @@
 		(instances
 			(project "passive-lipo-balancer-nano"
 				(path "/72d8573a-db7d-420b-a0f0-68b69316f634"
-					(reference "#PWR06")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
