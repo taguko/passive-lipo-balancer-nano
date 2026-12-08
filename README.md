@@ -42,60 +42,60 @@ Cell voltages are measured through resistor dividers, while individual cells are
 ```mermaid
 flowchart LR
 
-    USB["USB 5 V"]
+USB["USB 5 V"]
+Battery["2S / 3S LiPo Pack"]
+Cell2["Cell2+<br/>(≈7.4–8.4 V)"]
+JP1["JP1"]
 
-    Battery["2S / 3S LiPo Pack"]
-    Cell2["Cell2+<br/>(≈7.4–8.4 V)"]
+subgraph Nano["Arduino Nano"]
+    USB5V["USB Power Input"]
+    VIN["VIN"]
+    MCU["ATmega328P"]
+    ADC["ADC Inputs<br/>A0-A2"]
+    CTRL["Balancing Outputs<br/>D2-D4"]
+    MODE["Mode SW Input<br/>D8"]
+    I2C["I²C"]
+end
 
-    JP1["JP1"]
+subgraph Sense["Voltage Sensing"]
+    V1["Cell1 Divider"]
+    V2["Cell1+Cell2 Divider"]
+    V3["Cell1+Cell2+Cell3 Divider"]
+end
 
-    subgraph Nano["Arduino Nano"]
-        USB5V["USB Power Input"]
-        VIN["VIN"]
+subgraph Balance["Passive Balancing"]
+    B1["Cell1<br/>33Ω + Photorelay"]
+    B2["Cell2<br/>33Ω + Photorelay"]
+    B3["Cell3<br/>33Ω + Photorelay"]
+end
 
-        MCU["ATmega328P"]
+OLED["OLED Display"]
+SW["Mode Switch"]
 
-        ADC["ADC Inputs<br/>A0-A2"]
+USB --> USB5V
+Cell2 --> JP1
+JP1 --> VIN
 
-        CTRL["Balancing Outputs<br/>D2-D4"]
+Battery --> V1
+Battery --> V2
+Battery --> V3
 
-        I2C["I²C"]
-    end
+V1 --> ADC
+V2 --> ADC
+V3 --> ADC
 
-    subgraph Sense["Voltage Sensing"]
-        V1["Cell1 Divider"]
-        V2["Cell1+Cell2 Divider"]
-        V3["Cell1+Cell2+Cell3 Divider"]
-    end
+ADC --> MCU
+MCU --> CTRL
 
-    subgraph Balance["Passive Balancing"]
-        B1["Cell1<br/>33Ω + Photorelay"]
-        B2["Cell2<br/>33Ω + Photorelay"]
-        B3["Cell3<br/>33Ω + Photorelay"]
-    end
+CTRL --> B1
+CTRL --> B2
+CTRL --> B3
 
-    OLED["OLED Display"]
-    SW["Mode Switch"]
+MCU <--> I2C
+I2C <--> OLED
 
-    USB --> USB5V
-
-    Cell2 --> JP1
-    JP1 --> VIN
-
-    Battery --> V1
-    Battery --> V2
-    Battery --> V3
-
-    V1 --> ADC
-    V2 --> ADC
-    V3 --> ADC
-
-    CTRL --> B1
-    CTRL --> B2
-    CTRL --> B3
-
-    I2C <--> OLED
-    SW --> MCU
+SW --> MODE
+MODE --> MCU
 ```
 
 ### Control Flow
