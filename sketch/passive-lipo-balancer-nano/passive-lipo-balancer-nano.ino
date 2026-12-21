@@ -59,6 +59,7 @@ void loop() {
   digitalWrite(Sink_Cell1, LOW);
   digitalWrite(Sink_Cell2, LOW);
   digitalWrite(Sink_Cell3, LOW);
+  delay(1);  // TLP241A turn-off.max is "1ms"
 
   // Voltage check
   voltage_cell[0] = mapf(analogRead(V_Cell1), 0, 1023, 0, 1.1) / voltage_division_ratio;
