@@ -14,11 +14,9 @@ void oled_setup() {
 }
 
 void oled_handle() {
-  display.ssd1306_command(SSD1306_DISPLAYOFF);
-
   display.clearDisplay();
   display.setTextColor(WHITE);
-  display.setTextSize(1);
+  display.setTextSize(0.8);
 
   String info;
   display.setCursor(0, 0);
@@ -28,17 +26,15 @@ void oled_handle() {
     info = "Storage mode";
   display.println(info);
 
-  display.setCursor(0, 10);
+  display.setCursor(0, 9);
   info = "V_Cell1:" + String(voltage_cell[0]) + "V";
   display.println(info);
-  display.setCursor(0, 20);
+  display.setCursor(0, 16);
   info = "V_Cell2:" + String(voltage_cell[1]) + "V";
   display.println(info);
-  display.setCursor(0, 30);
+  display.setCursor(0, 24);
   info = "V_Cell3:" + String(voltage_cell[2]) + "V";
   display.println(info);
 
   display.display();
-
-  display.ssd1306_command(SSD1306_DISPLAYON);
 }
