@@ -5557,7 +5557,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_Socket"
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
 			(at 135.89 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6635,7 +6635,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_Socket"
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
 			(at 135.89 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6802,7 +6802,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_Socket"
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
 			(at 135.89 119.38 0)
 			(hide yes)
 			(show_name no)

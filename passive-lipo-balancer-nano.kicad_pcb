@@ -92,12 +92,12 @@
 		)
 	)
 	(property "REV" "1.0.0")
-	(footprint "Package_DIP:DIP-4_W7.62mm_Socket"
+	(footprint "Package_DIP:DIP-4_W7.62mm"
 		(layer "F.Cu")
 		(uuid "02a57e01-af7d-4eb7-8620-fe15ec6b51f5")
 		(at 107.545 53.605)
-		(descr "4-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
-		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
+		(descr "4-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
+		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U2"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
@@ -216,17 +216,6 @@
 			(layer "F.SilkS")
 			(uuid "ec3d133b-6e32-451c-ac08-ac238ce6281f")
 		)
-		(fp_rect
-			(start -1.33 -1.39)
-			(end 8.95 3.93)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "20f10055-41bb-4236-93c2-661107fc4e42")
-		)
 		(fp_arc
 			(start 4.81 -1.33)
 			(mid 3.81 -0.33)
@@ -239,8 +228,8 @@
 			(uuid "4aa070b5-84b0-4341-a46a-1520e6c9ca84")
 		)
 		(fp_rect
-			(start -1.52 -1.58)
-			(end 9.14 4.12)
+			(start -1.06 -1.52)
+			(end 8.67 4.07)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -298,17 +287,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "3942c2c0-5b92-4bee-994b-405bd49b010e")
-		)
-		(fp_rect
-			(start -1.27 -1.33)
-			(end 8.89 3.87)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "d55ece8b-170f-4e5c-b59a-150b775c3073")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 3.81 1.27 0)
@@ -369,7 +347,7 @@
 			(uuid "bcb4abbe-fd65-4dce-a687-63e884b28b34")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-4_W7.62mm_Socket.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-4_W7.62mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -998,12 +976,12 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-4_W7.62mm_Socket"
+	(footprint "Package_DIP:DIP-4_W7.62mm"
 		(layer "F.Cu")
 		(uuid "644d960b-8102-43a5-acd5-dbd2d870c6cc")
 		(at 107.545 67.105)
-		(descr "4-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
-		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
+		(descr "4-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
+		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U4"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
@@ -1122,17 +1100,6 @@
 			(layer "F.SilkS")
 			(uuid "56386236-eae1-46ae-8f24-acb0ddf41900")
 		)
-		(fp_rect
-			(start -1.33 -1.39)
-			(end 8.95 3.93)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "35ad5805-1031-4d76-813d-67c8f7d4e9ec")
-		)
 		(fp_arc
 			(start 4.81 -1.33)
 			(mid 3.81 -0.33)
@@ -1145,8 +1112,8 @@
 			(uuid "ee091d42-c2a4-40e7-96a0-1b719c54b130")
 		)
 		(fp_rect
-			(start -1.52 -1.58)
-			(end 9.14 4.12)
+			(start -1.06 -1.52)
+			(end 8.67 4.07)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -1204,17 +1171,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "d3f3fe8c-4594-4919-b75b-89b41c159f26")
-		)
-		(fp_rect
-			(start -1.27 -1.33)
-			(end 8.89 3.87)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "9cb8004f-139d-4f6c-9090-f0716900078f")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 3.81 1.27 0)
@@ -1275,7 +1231,7 @@
 			(uuid "8dee0b35-0078-4c94-b678-7596e6423c70")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-4_W7.62mm_Socket.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-4_W7.62mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4961,12 +4917,12 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-4_W7.62mm_Socket"
+	(footprint "Package_DIP:DIP-4_W7.62mm"
 		(layer "F.Cu")
 		(uuid "e6497ff9-c14e-4c3b-bec8-3ee28ed36948")
 		(at 107.545 60.355)
-		(descr "4-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
-		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
+		(descr "4-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
+		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U3"
 			(at 3.81 -2.33 0)
 			(layer "F.SilkS")
@@ -5085,17 +5041,6 @@
 			(layer "F.SilkS")
 			(uuid "cc999c8c-f3f7-48c4-8d0b-1a0c73706908")
 		)
-		(fp_rect
-			(start -1.33 -1.39)
-			(end 8.95 3.93)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "2399b8cf-7d87-494b-99fa-b530062086ad")
-		)
 		(fp_arc
 			(start 4.81 -1.33)
 			(mid 3.81 -0.33)
@@ -5108,8 +5053,8 @@
 			(uuid "628dd3ac-470b-4398-a363-51de57a91d8d")
 		)
 		(fp_rect
-			(start -1.52 -1.58)
-			(end 9.14 4.12)
+			(start -1.06 -1.52)
+			(end 8.67 4.07)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -5167,17 +5112,6 @@
 			)
 			(layer "F.Fab")
 			(uuid "c4dec52a-4679-4a53-9ccc-18202ff29fc5")
-		)
-		(fp_rect
-			(start -1.27 -1.33)
-			(end 8.89 3.87)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "0b5472b1-e042-4b7f-836d-940aad574c2d")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 3.81 1.27 0)
@@ -5238,7 +5172,7 @@
 			(uuid "c08bd0a8-0ee7-4188-9791-72918822cef4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-4_W7.62mm_Socket.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-4_W7.62mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
