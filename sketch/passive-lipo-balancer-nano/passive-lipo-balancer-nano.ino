@@ -7,9 +7,9 @@
 
 const float voltage_storage = 3.80;
 
-const float allowable_error = 0.005;
+const float allowable_error = 0.001;
 
-const uint32_t cycle = 20;  // [ms]
+const uint32_t cycle = 1000;  // [ms]
 
 const float R1 = 100000;
 const float R2 = 8200;
@@ -21,9 +21,9 @@ const int Sink_Cell1 = 2;
 const int Sink_Cell2 = 3;
 const int Sink_Cell3 = 4;
 
-const int V_Cell1 = A0;
-const int V_Cell2 = A1;
-const int V_Cell3 = A2;
+const int V_Cell1_PIN = A0;
+const int V_Cell2_PIN = A1;
+const int V_Cell3_PIN = A2;
 
 float voltage_cell[] = { 0, 0, 0 };
 
@@ -42,9 +42,9 @@ void setup() {
   pinMode(Sink_Cell2, OUTPUT);
   pinMode(Sink_Cell3, OUTPUT);
 
-  pinMode(V_Cell1, INPUT);
-  pinMode(V_Cell2, INPUT);
-  pinMode(V_Cell3, INPUT);
+  pinMode(V_Cell1_PIN, INPUT);
+  pinMode(V_Cell2_PIN, INPUT);
+  pinMode(V_Cell3_PIN, INPUT);
 
   pinMode(LED_BUILTIN, OUTPUT);
 
@@ -54,6 +54,7 @@ void setup() {
 
 void loop() {
   uint32_t preMillis = millis();
+  float V_Cell1, V_Cell2, V_Cell3;
 
   // Ready
   digitalWrite(Sink_Cell1, LOW);
@@ -62,9 +63,14 @@ void loop() {
   delay(1);  // TLP241A turn-off.max is "1ms"
 
   // Voltage check
-  voltage_cell[0] = mapf(analogRead(V_Cell1), 0, 1023, 0, 1.1) / voltage_division_ratio;
-  voltage_cell[1] = mapf(analogRead(V_Cell2) - analogRead(V_Cell1), 0, 1023, 0, 1.1) / voltage_division_ratio;
-  voltage_cell[2] = mapf(analogRead(V_Cell3) - analogRead(V_Cell2), 0, 1023, 0, 1.1) / voltage_division_ratio;
+  V_Cell1 = avg_adc(V_Cell1_PIN);
+  V_Cell2 = avg_adc(V_Cell2_PIN);
+  V_Cell3 = avg_adc(V_Cell3_PIN);
+
+  voltage_cell[0] = mapf(V_Cell1, 0, 1023, 0, 1.1) / voltage_division_ratio;
+  voltage_cell[1] = mapf(V_Cell2 - V_Cell1, 0, 1023, 0, 1.1) / voltage_division_ratio;
+  voltage_cell[2] = mapf(V_Cell3 - V_Cell2, 0, 1023, 0, 1.1) / voltage_division_ratio;
+
   serial_handle();
   oled_handle();
 
@@ -75,15 +81,16 @@ void loop() {
     Balance_discharge();
 
   // Wait
-  while ((millis() - preMillis) < cycle)
-    ;
+  while ((millis() - preMillis) < cycle) {
+    //Serial.println((millis() - preMillis));
+  }
 }
 
 void serial_handle() {
   if (digitalRead(SW1) == HIGH)
-    Serial.print("Balance mode ");
-  else
     Serial.print("Storage mode ");
+  else
+    Serial.print("Balance mode ");
   String info;
   info = "V_Cell1:" + String(voltage_cell[0]) + "V ";
   Serial.print(info);
@@ -98,4 +105,13 @@ float mapf(float x, float in_min, float in_max,
   return (x - in_min) * (out_max - out_min)
            / (in_max - in_min)
          + out_min;
+}
+
+float avg_adc(uint8_t analogPin) {
+  uint32_t sum = 0;
+  for (int i = 0; i < 100; i++) {
+    sum += analogRead(analogPin);
+    delayMicroseconds(100);
+  }
+  return (float)sum / 100;
 }

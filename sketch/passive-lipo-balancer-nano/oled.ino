@@ -21,9 +21,9 @@ void oled_handle() {
   String info;
   display.setCursor(0, 0);
   if (digitalRead(SW1) == HIGH)
-    info = "Balance mode";
-  else
     info = "Storage mode";
+  else
+    info = "Balance mode";
   display.println(info);
 
   display.setCursor(0, 9);
