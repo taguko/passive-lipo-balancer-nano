@@ -2,7 +2,7 @@
 
 void Storage_discharge() {
   bool run_discharge = false;
-  
+
   // run discharge?
   for (int i = 0; i < 3; i++) {
     if (voltage_storage < voltage_cell[i])
@@ -23,7 +23,7 @@ void Balance_discharge() {
   // find minimum(goal) valtage cell
   float voltage_cell_min = 4.2;
   for (int i = 0; i < 3; i++) {
-    if (voltage_cell[i] < voltage_cell_min)
+    if ((voltage_cell[i] < voltage_cell_min) && (0 != voltage_cell[i]))
       voltage_cell_min = voltage_cell[i];
   }
 
