@@ -7,10 +7,10 @@
 
 
 const float voltage_cut_off = 3.00;
-const float voltage_storage = 3.8;
+const float voltage_storage = 3.80;
 
-const float cali_Cell1 = 1.008;
-const float cali_Cell2 = 0.997;
+const float cali_Cell1 = 1;
+const float cali_Cell2 = 1;
 const float cali_Cell3 = 1;
 
 const float allowable_error = 0.005;  //[V]
@@ -117,7 +117,7 @@ float avg_adc(uint8_t analogPin) {
   uint32_t sum = 0;
   for (int i = 0; i < 1000; i++) {
     sum += analogRead(analogPin);
-    delayMicroseconds(100);
+    delayMicroseconds(1);
   }
   return (float)sum / 1000;
 }
