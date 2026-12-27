@@ -119,7 +119,7 @@ flowchart TD
 
     BALANCE["Balance_discharge()"]
 
-    WAIT["Wait Until 20 ms Cycle Elapses"]
+    WAIT["Wait Until 1000 ms Cycle Elapses"]
 
     START --> OFF
     OFF --> MEASURE
