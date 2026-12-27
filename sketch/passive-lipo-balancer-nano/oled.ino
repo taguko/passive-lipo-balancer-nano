@@ -26,14 +26,14 @@ void oled_handle() {
     info = "Balance mode";
   display.println(info);
 
-  display.setCursor(0, 9);
-  info = "V_Cell1:" + String(voltage_cell[0]) + "V";
+  display.setCursor(0, 8);
+  info = "V_Cell1:" + String(voltage_cell[0], 3) + "V";
   display.println(info);
   display.setCursor(0, 16);
-  info = "V_Cell2:" + String(voltage_cell[1]) + "V";
+  info = "V_Cell2:" + String(voltage_cell[1], 3) + "V";
   display.println(info);
   display.setCursor(0, 24);
-  info = "V_Cell3:" + String(voltage_cell[2]) + "V";
+  info = "V_Cell3:" + String(voltage_cell[2], 3) + "V";
   display.println(info);
 
   display.display();
