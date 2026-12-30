@@ -1,4 +1,4 @@
-# passive-lipo-balancer-nano
+# Passive LiPo Balancer Nano
 
 A proof-of-technology passive LiPo cell balancer based on Arduino Nano.
 
