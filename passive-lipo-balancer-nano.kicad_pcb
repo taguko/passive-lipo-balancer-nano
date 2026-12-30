@@ -6184,6 +6184,28 @@
 		(layer "Edge.Cuts")
 		(uuid "25bc50b3-5d5a-4713-8332-f0cdcb477b30")
 	)
+	(gr_text "B-"
+		(at 123.3 82 0)
+		(layer "F.SilkS")
+		(uuid "da53135c-1969-45f6-9410-5b653421e03d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "B-"
+		(at 123.3 92.9 0)
+		(layer "F.SilkS")
+		(uuid "9dff4063-1375-41e9-8c36-2fb9b0f5b0df")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(bold yes)
+			)
+		)
+	)
 	(gr_text "Only for use alone!"
 		(at 125 78 0)
 		(layer "F.SilkS")
@@ -6207,8 +6229,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "passive-lipo-balancer-nano\n"
-		(at 84 122.5 0)
+	(gr_text "Passive LiPo Balancer Nano"
+		(at 84 123 0)
 		(layer "F.SilkS")
 		(uuid "8c415022-afc7-47ac-9d61-c96002cc1071")
 		(effects
